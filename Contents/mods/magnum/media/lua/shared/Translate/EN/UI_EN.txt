@@ -1,0 +1,4 @@
+Magnum = Magnum
+MagnumDesc = Zoolander himself. Can’t turn left, but looks ridiculously good doing it.
+ModelsFigure = Model's Figure
+ModelsFigureDesc = Born to pose.
